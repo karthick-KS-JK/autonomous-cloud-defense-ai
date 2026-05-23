@@ -1,0 +1,15 @@
+fastapi==0.136.1
+uvicorn[standard]==0.47.0
+pydantic==2.13.4
+python-dotenv==1.2.2
+psycopg[binary]==3.2.13
+redis==6.4.0
+celery==5.6.0
+boto3==1.42.2
+azure-identity==1.25.1
+azure-mgmt-resource==24.0.0
+google-cloud-asset==4.3.0
+openai==2.14.0
+anthropic==0.75.0
+pytest==9.0.3
+httpx==0.28.1
